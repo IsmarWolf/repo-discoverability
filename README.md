@@ -40,3 +40,7 @@ python audit.py --selftest            # verify the scanner
 ```
 
 Output is one JSON object per repo with `gaps`, `score`, `site_signals`, `remote`, and `dirty_worktree`.
+
+## License
+
+[MIT](LICENSE)
